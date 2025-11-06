@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitgnore
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Image and video files (if you want to exclude the example video)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+
+# Environment
+.conda/
+.pytest_cache/
+.hypothesis/
+
+# OS generated
+.DS_Store
+Thumbs.db
